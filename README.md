@@ -33,7 +33,7 @@ Ky projekt është një aplikacion web që ndihmon përdoruesit të shikojnë pa
 ![Pamja e Aplikacionit](docs/Pamja.png)
 
 ## 6. Lidhja e publikimit (GitHub Pages)
-**Lidhja:** [ https://dionkaqanolli8-dot.github.io/projekti-X-5-parkingu-ne-prishtin/]
+**Lidhja:** [https://github.com/dionkaqanolli8-dot/projekti-X-5-parkingu-ne-prishtin]
 
 
 
