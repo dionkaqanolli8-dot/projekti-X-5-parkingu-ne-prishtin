@@ -1,0 +1,122 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parkingu në Prishtinë</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <h2>🅿 Parkingu</h2>
+        <ul>
+            <li><a href="#ballina">Ballina</a></li>
+            <li><a href="#parkingjet">Parkingjet</a></li>
+            <li><a href="#harta">Harta</a></li>
+            <li><a href="#rezervimi">Rezervimi</a></li>
+            
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="hero" id="ballina">
+        <h1>Gjej parkingun tënd në Prishtinë</h1>
+        <p>Gjej vende të lira, kontrollo çmimet dhe rezervo parkingun.</p>
+        <a href="#parkingjet" class="btn">Shiko parkingjet</a>
+    </section>
+
+    <section class="statistics">
+        <div class="stat">
+            <h2 id="total">0</h2>
+            <p>Parkingje gjithsej</p>
+        </div>
+        <div class="stat">
+            <h2 id="free">0</h2>
+            <p>Vende të lira</p>
+        </div>
+        <div class="stat">
+            <h2 id="occupied">0</h2>
+            <p>Vende të zëna</p>
+        </div>
+    </section>
+
+    <section id="parkingjet">
+        <h2 class="section-title">Parkingjet në Prishtinë</h2>
+
+        <input type="text" id="search"
+        placeholder="Kërko sipas emrit ose zonës...">
+
+        <select id="zone-filter">
+    <option value="">Të gjitha zonat</option>
+    <option value="Qendra">Qendra</option>
+    <option value="Ulpiane">Ulpiana</option>
+    <option value="Dardani">Dardania</option>
+    <option value="Bregu i Diellit">Bregu i Diellit</option>
+    <option value="Pejton">Pejton</option>
+    <option value="Kalabri">Kalabria</option>
+    <option value="Garibaldi">Garibaldi</option>
+    <option value="Rruga B">Rruga B</option>
+    </select>
+
+        <div id="parking-list" class="parking-list"></div>
+    </section>
+
+
+
+
+<section class="map-section" id="harta">
+    <h2>Harta e parkingjeve në Prishtinë</h2>
+
+    <p>
+        Shiko zonën e parkingjeve dhe kërko
+        lokacionet në hartë.
+    </p>
+
+    <iframe
+        src="https://www.google.com/maps?q=parking+Prishtina&output=embed"
+        title="Harta e parkingjeve në Prishtinë"
+        loading="lazy">
+    </iframe>
+
+</section>
+
+
+    <section id="rezervimi" class="reservation">
+        <h2>Rezervo vendparkingun</h2>
+
+        <form id="booking-form">
+            <label>Emri dhe mbiemri</label>
+            <input type="text" id="name"
+            placeholder="Shkruaj emrin" required>
+
+            <label>Parkingun</label>
+            <select id="parking-choice" required>
+                <option value="">Zgjedh parkingun</option>
+            </select>
+
+            <label>Data e rezervimit</label>
+            <input type="date" id="date" required>
+
+            <label>Numri i orëve</label>
+            <input type="number" id="hours"
+            min="1" max="24" required>
+
+            <button type="submit">Rezervo tani</button>
+        </form>
+
+        <p id="message" role="status"></p>
+    </section>
+</main>
+
+<footer>
+    <p>© 2026 Parkingu në Prishtinë </p>
+    <p></p>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
